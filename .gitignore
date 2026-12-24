@@ -1,0 +1,11 @@
+node_modules
+.next
+*.pem
+*.key
+*.crt
+.env
+*.env.local
+*.env.development
+*.env.test
+*.env.production
+.DS_Store
