@@ -8,6 +8,7 @@ import { BRAND } from "@/lib/prd-data";
 
 const NAV_LINKS = [
   { href: "/", label: "Overview" },
+  { href: "/demo", label: "Live Demo" },
   { href: "/agents", label: "Agents" },
   { href: "/architecture", label: "Architecture" },
   { href: "/use-cases", label: "Use Cases" },

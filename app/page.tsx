@@ -53,17 +53,17 @@ export default function HomePage() {
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <Link
-                  href="/agents"
+                  href="/demo"
                   className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-sky-500 to-violet-600 px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-8px_rgba(56,189,248,0.55)] transition hover:brightness-110"
                 >
-                  Explore the 13 Agents
+                  Run Interactive Demo
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
-                  href="/architecture"
+                  href="/agents"
                   className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-6 py-3 text-sm font-semibold text-slate-200 transition hover:bg-white/[0.08] hover:border-sky-400/40"
                 >
-                  9-Stage Pipeline & Graph
+                  Explore the 13 Agents
                 </Link>
               </div>
 

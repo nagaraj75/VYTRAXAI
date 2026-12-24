@@ -40,6 +40,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/demo" className="hover:text-sky-300 transition">
+                  Interactive Demo (All 13 Agents)
+                </Link>
+              </li>
+              <li>
                 <Link href="/agents" className="hover:text-sky-300 transition">
                   Multi-Agent System (12+1)
                 </Link>
