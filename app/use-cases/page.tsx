@@ -4,7 +4,7 @@ import { BRAND, USE_CASES } from "@/lib/prd-data";
 import PersonaExplorer from "@/components/PersonaExplorer";
 
 export const metadata: Metadata = {
-  title: `Personas & Use Cases — ${BRAND.name}`,
+  title: "Personas & Use Cases",
   description: "Where VYTRAXAI is used and how it helps 7 enterprise engineering and business roles.",
 };
 

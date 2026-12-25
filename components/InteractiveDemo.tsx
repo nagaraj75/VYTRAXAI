@@ -276,7 +276,7 @@ export default function InteractiveDemo() {
                 : currentStage >= 9
                 ? "Replay Simulation"
                 : currentStage === 0
-                ? "Run Live Simulation"
+                ? "Run Simulation"
                 : "Resume"}
             </button>
 
@@ -603,12 +603,12 @@ export default function InteractiveDemo() {
             <div className="mt-5 border-t border-white/10 pt-4">
               <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-2.5">
                 <Terminal className="h-3.5 w-3.5 text-sky-400" />
-                Live Execution Trace ({traceEntries.length})
+                Simulated Execution Trace ({traceEntries.length})
               </div>
               <div className="max-h-56 overflow-y-auto space-y-2 pr-1">
                 {traceEntries.length === 0 ? (
                   <p className="text-xs text-slate-500 italic">
-                    Press &ldquo;Run Live Simulation&rdquo; above to watch all 13 agents execute in real time.
+                    Press &ldquo;Run Simulation&rdquo; above to step through how all 13 agents would execute.
                   </p>
                 ) : (
                   traceEntries.map((entry, i) => (

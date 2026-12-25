@@ -4,7 +4,7 @@ import { BRAND } from "@/lib/prd-data";
 import AgentHubInteractive from "@/components/AgentHubInteractive";
 
 export const metadata: Metadata = {
-  title: `Multi-Agent Architecture — ${BRAND.name}`,
+  title: "Multi-Agent Architecture",
   description: "Explore all 13 specialized AI agents inside VYTRAXAI.",
 };
 

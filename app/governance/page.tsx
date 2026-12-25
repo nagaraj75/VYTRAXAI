@@ -9,7 +9,7 @@ import {
 } from "@/lib/prd-data";
 
 export const metadata: Metadata = {
-  title: `KPIs, Security & Roadmap — ${BRAND.name}`,
+  title: "KPIs, Security & Roadmap",
   description:
     "Success criteria, security governance, delivery roadmap, and explicit non-goals for VYTRAXAI.",
 };

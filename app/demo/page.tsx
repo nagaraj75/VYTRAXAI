@@ -4,9 +4,9 @@ import { BRAND } from "@/lib/prd-data";
 import InteractiveDemo from "@/components/InteractiveDemo";
 
 export const metadata: Metadata = {
-  title: `Interactive Demo — ${BRAND.name}`,
+  title: "Interactive Demo (Simulation)",
   description:
-    "Run a live interactive simulation of all 13 VYTRAXAI agents collaborating across the 9-stage change intelligence pipeline.",
+    "Run an interactive simulation of how all 13 VYTRAXAI agents would collaborate across the 9-stage change intelligence pipeline.",
 };
 
 export default function DemoPage() {
@@ -16,15 +16,15 @@ export default function DemoPage() {
         <div className="max-w-3xl">
           <div className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-500/10 px-3 py-1 text-xs font-medium text-sky-200">
             <Play className="h-3.5 w-3.5" />
-            Live Multi-Agent Flow Simulation
+            Simulated Multi-Agent Flow
           </div>
           <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
             Interactive Demo — All 13 Agents in Action
           </h1>
           <p className="mt-3 text-base leading-relaxed text-slate-300">
-            Choose a real PRD change scenario, hit{" "}
-            <strong className="text-sky-200">Run Live Simulation</strong>, and watch
-            the Orchestrator dispatch specialist agents in parallel—through
+            Choose a sample PRD change scenario, hit{" "}
+            <strong className="text-sky-200">Run Simulation</strong>, and watch how
+            the Orchestrator would dispatch specialist agents in parallel—through
             independent challenge, the Stage 8 human approval gate, and Stage 9
             outcome learning.
           </p>

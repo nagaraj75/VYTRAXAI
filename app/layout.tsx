@@ -18,7 +18,10 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: `${BRAND.name} — ${BRAND.tagline}`,
+  title: {
+    default: "VytraxAI — Change Intelligence Blueprint & Simulation",
+    template: "%s — VytraxAI",
+  },
   description: BRAND.summary,
 };
 

@@ -11,7 +11,7 @@ import {
 import PipelineStepper from "@/components/PipelineStepper";
 
 export const metadata: Metadata = {
-  title: `Pipeline & Graph Architecture — ${BRAND.name}`,
+  title: "Pipeline & Graph Architecture",
   description:
     "Interactive 9-stage pipeline, readiness states, dependency graph ontology, and 7-factor risk model.",
 };
